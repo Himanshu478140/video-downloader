@@ -423,13 +423,7 @@ function App() {
           <li><a href="#faq" className={activeSection === 'faq' ? 'active' : ''} onClick={(e) => scrollToSection(e, 'faq')}>FAQ</a></li>
         </ul>
 
-        <a
-          href="https://github.com/Himanshu478140/Lumina_Video/releases/download/v1.0.0/LuminaVideo_Setup.exe"
-          className="nav-cta"
-          download
-        >
-          <Icons.Download /> Download App
-        </a>
+
       </nav>
 
       {/* ===== HERO ===== */}
